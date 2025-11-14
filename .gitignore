@@ -1,0 +1,112 @@
+# .NET MAUI Project Ignore (iOS + Android via VS Code / Rider on M2 Mac)
+
+## Build Results
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.usertasks
+
+## Visual Studio / Rider / VS Code
+.idea/
+.vscode/
+*.csproj.user
+*.sln.docstates
+*.vs/
+*.vscode/
+*.DS_Store
+
+## MAUI Specific
+# Android
+android/bin/
+android/obj/
+android/app/bin/
+android/app/obj/
+android/local.properties
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/gradle.properties
+android/*.apk
+android/*.aab
+
+# iOS
+ios/bin/
+ios/obj/
+ios/MTouch.cache/
+ios/*.app/
+ios/*.dSYM/
+ios/*.ipa
+ios/Info.plist
+ios/Entitlements.plist
+ios/*.xcworkspace/
+ios/*.xcodeproj/
+ios/DerivedData/
+ios/.xcode/
+ios/build/
+ios/*.pbxproj.user
+
+# macOS Catalyst (if enabled)
+macos/bin/
+macos/obj/
+
+# Windows (if cross-targeting from another machine)
+windows/
+
+## NuGet & Packages
+packages/
+*.nupkg
+nuget.exe
+*.nuget.props
+*.nuget.targets
+
+## Local Environment
+.env
+*.log
+*.tmp
+*.cache
+
+## MAUI Diagnostics & Emulators
+*.diagnostics
+*.hotreload
+Resources/Splash/*.png
+Resources/Splash/*.svg
+Resources/Fonts/*.ttf
+
+## Rider / VS Code Specific
+.idea/*
+!.idea/runConfigurations/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/contentModel.xml
+.idea/**/dataSources.local.xml
+
+## Secrets & Credentials
+*.pfx
+*.cer
+*.key
+*.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
+secrets.json
+
+## Testing Artifacts
+TestResults/
+*.trx
+
+## MAUI Workload & Tooling
+~/.nuget/
+~/.templateengine/
+~/.maui/
+msbuild.log
+
+## Optional: Ignore generated app icons/splash if using tools
+Resources/appicon.*
+Resources/splash.*
+
+# End of file
